@@ -3,12 +3,16 @@
 # to be added to the owners-gen input data.
 approvers:
 - elmiko
-- jkyros
 - joelsmith
 - maxcao13
+- nrb
+- LucasAndFlores
+- linkvt
 reviewers:
 - elmiko
-- jkyros
 - joelsmith
 - maxcao13
+- nrb
+- LucasAndFlores
+- linkvt
 component: Cluster Autoscaler
